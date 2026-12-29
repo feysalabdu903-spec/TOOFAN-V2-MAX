@@ -1,0 +1,7 @@
+{
+  "app_name": "TOOFAN V2 MAX",
+  "version": "1.0.0",
+  "servers": [],
+  "auto_connect": true,
+  "protocol": "WireGuard"
+}
